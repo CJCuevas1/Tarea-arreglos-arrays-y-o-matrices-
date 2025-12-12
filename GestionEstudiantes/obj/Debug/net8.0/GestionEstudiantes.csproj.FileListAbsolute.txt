@@ -1,0 +1,14 @@
+C:\Users\Andrews\Desktop\GestionEstudiantes\bin\Debug\net8.0\GestionEstudiantes.exe
+C:\Users\Andrews\Desktop\GestionEstudiantes\bin\Debug\net8.0\GestionEstudiantes.deps.json
+C:\Users\Andrews\Desktop\GestionEstudiantes\bin\Debug\net8.0\GestionEstudiantes.runtimeconfig.json
+C:\Users\Andrews\Desktop\GestionEstudiantes\bin\Debug\net8.0\GestionEstudiantes.dll
+C:\Users\Andrews\Desktop\GestionEstudiantes\bin\Debug\net8.0\GestionEstudiantes.pdb
+C:\Users\Andrews\Desktop\GestionEstudiantes\obj\Debug\net8.0\GestionEstudiantes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Andrews\Desktop\GestionEstudiantes\obj\Debug\net8.0\GestionEstudiantes.AssemblyInfoInputs.cache
+C:\Users\Andrews\Desktop\GestionEstudiantes\obj\Debug\net8.0\GestionEstudiantes.AssemblyInfo.cs
+C:\Users\Andrews\Desktop\GestionEstudiantes\obj\Debug\net8.0\GestionEstudiantes.csproj.CoreCompileInputs.cache
+C:\Users\Andrews\Desktop\GestionEstudiantes\obj\Debug\net8.0\GestionEstudiantes.dll
+C:\Users\Andrews\Desktop\GestionEstudiantes\obj\Debug\net8.0\refint\GestionEstudiantes.dll
+C:\Users\Andrews\Desktop\GestionEstudiantes\obj\Debug\net8.0\GestionEstudiantes.pdb
+C:\Users\Andrews\Desktop\GestionEstudiantes\obj\Debug\net8.0\GestionEstudiantes.genruntimeconfig.cache
+C:\Users\Andrews\Desktop\GestionEstudiantes\obj\Debug\net8.0\ref\GestionEstudiantes.dll
